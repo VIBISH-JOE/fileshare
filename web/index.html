@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>LanSend</title>
+</head>
+<body>
+<h2>LanSend</h2>
+
+<input id="file" placeholder="Full file path"><br><br>
+<input id="ip" placeholder="Receiver IP"><br><br>
+
+<button onclick="send()">Send</button>
+
+<p id="state">Idle</p>
+<progress id="bar" value="0" max="100"></progress>
+
+<script src="app.js"></script>
+</body>
+</html>
